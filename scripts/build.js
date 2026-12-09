@@ -1,0 +1,1 @@
+const fs=require('fs');const path=require('path');const out='www';fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(out,{recursive:true});for(const f of ['index.html','style.css','game.js'])fs.copyFileSync(f,path.join(out,f));console.log('Web build tayyor: www/');
